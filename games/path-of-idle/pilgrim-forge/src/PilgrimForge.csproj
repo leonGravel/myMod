@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <GameDir Condition="'$(GameDir)' == ''">$(PATH_OF_IDLE_DIR)</GameDir>
+    <CoreDir>$(GameDir)\BepInEx\core</CoreDir>
+    <InteropDir>$(GameDir)\BepInEx\interop</InteropDir>
+  </PropertyGroup>
+  <Target Name="CheckGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(GameDir)' == ''" Text="Set PATH_OF_IDLE_DIR or pass -p:GameDir=... to point to the PathOfIdle installation." />
+    <Error Condition="!Exists('$(CoreDir)\0Harmony.dll') or !Exists('$(InteropDir)\Assembly-CSharp.dll')" Text="Install BepInEx 6 IL2CPP and start the game once to generate the interop assemblies." />
+  </Target>
+  <ItemGroup>
+    <Reference Include="$(CoreDir)\BepInEx.*.dll;$(CoreDir)\0Harmony.dll;$(CoreDir)\Il2CppInterop.Runtime.dll;$(InteropDir)\Assembly-CSharp.dll;$(InteropDir)\Unity*.dll;$(InteropDir)\Il2Cpp*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

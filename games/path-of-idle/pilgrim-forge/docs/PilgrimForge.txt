@@ -1,0 +1,43 @@
+Pilgrim Forge 1.2.0 · 放置之路：古神复苏
+适配 Steam 4243990 / Build 27284784，Windows x64，BepInEx 6 IL2CPP be.793。
+使用游戏已有字体与按钮贴图。无需热键，不加载旧版预设。仅在游戏内操作，不编辑存档文件。
+
+安装与移除
+请备份存档，先安装 BepInEx 6 IL2CPP Windows x64。安装包不包含 BepInEx 和 Vortex 游戏支持扩展。
+手动安装时，将压缩包中的 BepInEx 文件夹合并到 PathOfIdle.exe 所在目录。不要覆盖其他插件。
+如果 Vortex 没有识别本游戏或无法正确部署，请改用上述手动安装方式。两种方式选一种即可。
+在已启用 Path of Idle 扩展的 Vortex 中管理本游戏。保留 BepInEx，移除旧配装插件。
+关闭游戏，将 PilgrimForge-1.2.0-Public.zip 拖入 Mods，启用并部署，随后启动游戏。
+目标文件是 BepInEx/plugins/PilgrimForge/PilgrimForge.dll。请勿重复安装。
+若要停用，关闭游戏，在 Vortex 中禁用并重新部署。卸载不会撤销已发生的游戏操作。
+日志位于 BepInEx/LogOutput.log，搜索 Pilgrim Forge。大版本更新后建议先停用并核实兼容性。
+
+配装
+打开当前角色的流派推荐。装备图标下沿显示已穿戴、未拥有或来源。点击绿色文字换上单件。
+穿戴整套会跳过缺少、已穿戴和不符合穿戴条件的项目。重复推荐需要相应数量的实物。
+同款优先保留已穿的，再按可用性、品质、等级、强化等级挑选。符文之语需要底材和符文之语都匹配。
+检查背包、已解锁的普通仓库和珍藏。不会从其他角色身上拿装备。仓库取出需至少一个背包空位。
+普通仓库取出后若穿戴失败，会尝试退回原位。珍藏取出后若穿戴失败，物品可能留在背包。
+
+天赋
+点击专精选择右侧的「应用推荐天赋」查看预览。确认后才执行。需要重置时显示血液费用，资源不足时中止。
+游戏推荐数据只提供技能和专精列表。插件按技能在前、专精在后的顺序轮流加点，优先补齐低等级项目。
+没有获得的随机天赋、受锁定的项目会跳过，不会洗出或创建技能。没有可用目标时不会重置。
+重置和分配分步执行，游戏可能拒绝部分加点，未分配点数留给你手动处理。首次使用建议先备份存档。
+
+开箱
+打开角色背包，在「过滤」左侧点击「开箱入库」。仓库界面里同一位置由原有「放入」占用，先关闭仓库。
+物品来自背包和左侧道具栏。点击「开 1」「开 10」「开 100」或「整组」会立即开始，按「停止开箱」取消余下的数量。
+背包至少留一格，普通仓库至少留一格。专用入口逐个开箱并核对转存结果。空间不足、奖励无法核实或窗口关闭时停止。
+原生右键开箱也默认尝试自动入库。点击开箱面板左上角「右键入库」切换，仅本次运行有效。开关不影响面板内主动发起的开箱。
+原生操作仍由游戏控制扣箱。若仓库满或无法确认来源，奖励可能保留在背包。仅处理当前开出的装备，不追溯旧物，不卖出或分解。
+
+游戏的自动出售过滤规则保持不变。过滤数量包含游戏标记为自动出售或等待后仍不在背包、且不符合保留规则的掉落。若无装备通过过滤，入库数量为零。
+
+English
+Pilgrim Forge 1.2.0 for Path of Idle: Old Gods Rising (Steam 4243990)
+Chinese in-game interface. The build screen shows equipment availability and lets you equip one item or a set. Preview recommended skills and masteries before applying a point distribution. A reset can cost blood. The chest menu deposits retained equipment into standard storage and respects the game's auto-sell filters.
+Back up your save. Install BepInEx 6 IL2CPP for Windows x64 first (tested with be.793, game build 27284784). With the game closed, extract the BepInEx folder beside PathOfIdle.exe. Alternatively, use Vortex with a compatible game extension and check the plugin path above. Do not use both methods. Neither dependency is bundled.
+Leave one free slot in the bag and one in standard storage. Click 开箱入库 beside 过滤 with storage closed. Right-click handling can be toggled in that menu. Only new chest equipment is tracked. If a transfer fails, check your bag.
+Remove PilgrimForge.dll with the game closed or disable and redeploy in Vortex. Removing the plugin does not undo gameplay changes.
+Development and documentation assisted by OpenAI Codex.

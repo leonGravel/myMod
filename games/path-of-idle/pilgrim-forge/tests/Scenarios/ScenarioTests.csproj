@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ScenarioTests.cs;../../src/Rules.cs;../../src/Inventory.cs;../../src/Talents.cs;../../src/Unpack.cs;../../src/BoxWatch.cs" />
+  </ItemGroup>
+</Project>
