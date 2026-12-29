@@ -12,6 +12,8 @@ Thumbs.db
 [Oo]bj/
 artifacts/
 TestResults/
+__pycache__/
+*.py[cod]
 [Bb]ep[Ii]n[Ee]x/
 *_Data/
 *.dll

@@ -1,0 +1,35 @@
+BalatroBot (Achievement Edition) — 随包说明 / Package Notes
+============================================================
+
+[简体中文]
+本模组基于开源项目 coder/balatrobot (MIT License) 构建，面向 Steamodded 与 Lovely 0.10.0 适配：
+1. 在本地 127.0.0.1:12346（可通过环境变量 BALATROBOT_PORT 修改）提供 JSON-RPC 2.0 HTTP 接口，无需任何屏幕键鼠控制（No Computer Use）。
+2. 默认保留原版公平规则（默认禁用 add / set 等改档指令）与玩家个人音画设置（加速跑局时不会覆盖 settings.jkr 中的音量与画面配置）。
+3. 原生联动已安装的 JokerWeights 模组，支持通过 `weights` 接口按目标成就实时热更新小丑抽取权重（无需重启游戏）。
+4. 新增 `achievements`（全成就、全图鉴、全挑战、金注、金贴纸进度与规划）、`weights`、`speed`、`step`（混合架构：既可由外部 AI Agent 逐步调用任意接口，也可委托游戏内高速算分器执行战术单步）。
+
+[English & Upstream MIT License]
+Based on https://github.com/coder/balatrobot (fork of besteon/balatrobot).
+
+MIT License
+
+Copyright (c) 2025 Coder
+Copyright (c) 2024 besteon, phughesion, giewev
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
