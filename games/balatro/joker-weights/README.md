@@ -6,10 +6,10 @@
 
 先退出游戏并备份存档。两种方式选一种。升级时先禁用旧包并重新部署，或将手动安装的旧目录移出 Mods。1.0.0 使用的 `lovely.toml` 与新版的 `lovely/weights.toml` 同时保留会导致重复加载。
 
-### Vortex
+### Vortex / NexusMods 安装
 
 1. 在 Games 中添加 Balatro，安装 [Balatro Vortex Extension](https://www.nexusmods.com/site/mods/1315) 并按提示重启。扩展会尝试安装 Lovely 和 Steamodded。本模组只依赖 Lovely。
-2. 在 Balatro 的 Mods 页选择 **Install From File**，选中 `JokerWeights-1.0.2-Public.zip`，启用并部署。保持原始 ZIP 结构，扩展可通过 Lua 文件或 `lovely/` 目录识别模组。
+2. 前往 [NexusMods · Joker Weights (#1074)](https://www.nexusmods.com/balatro/mods/1074)，点击 **Mod Manager Download（Vortex）** 一键安装，或下载 `JokerWeights-1.0.2-Public.zip` 后在 Balatro 的 Mods 页选择 **Install From File** 导入、启用并部署。保持原始 ZIP 结构，扩展可通过 Lua 文件或 `lovely/` 目录识别模组。
 3. 检查游戏目录中有 `winmm.dll`，在 `%APPDATA%\Balatro\Mods\` 下找到同一个模组目录内的 `JokerWeights.lua` 与 `lovely\weights.toml`。启动游戏，打开收藏中的小丑页，翻页按钮旁应显示“加权已开”。这是 Lovely 模组，无需在 Steamodded 列表中单独启用。
 
 ### 手动安装

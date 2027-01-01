@@ -2,14 +2,15 @@
 
 [Steam 2379780](https://store.steampowered.com/app/2379780/) · [返回合集](../../)
 
-| Mod | 说明 | 已测试环境 |
-| --- | --- | --- |
-| [Joker Weights](joker-weights/) | 在收藏页点击调整指定小丑在商店与小丑包中的抽取权重（1x ~ 50x） | Windows x64 · 1.0.1o-FULL · Lovely 0.10.0 · 兼容 Steamodded 26.1002.0 |
-| [BalatroBot](balatrobot/) | 基于 coder/balatrobot 的无屏 JSON-RPC 2.0 接口、联动 Joker Weights、通用全成就 Agent 与两阶段 150/150 全金贴工厂 | Windows x64 · 1.0.1o-FULL · Lovely 0.10.0 · Steamodded 26.1002.0 |
+| Mod | 说明 | 下载与发布页 | 已测试环境 |
+| --- | --- | --- | --- |
+| [Joker Weights](joker-weights/) | 在收藏页点击调整指定小丑在商店与小丑包中的抽取权重（1x ~ 50x） | [NexusMods #1074](https://www.nexusmods.com/balatro/mods/1074) | Windows x64 · 1.0.1o-FULL · Lovely 0.10.0 · 兼容 Steamodded 26.1002.0 |
+| [BalatroBot](balatrobot/) | 基于 coder/balatrobot 的无屏 JSON-RPC 2.0 接口、联动 Joker Weights、通用全成就 Agent 与两阶段 150/150 全金贴工厂 | [NexusMods #1075](https://www.nexusmods.com/balatro/mods/1075) | Windows x64 · 1.0.1o-FULL · Lovely 0.10.0 · Steamodded 26.1002.0 |
 
-## Vortex 安装
+## Vortex / NexusMods 一键安装
 
-在 Vortex 的 Games 中添加 Balatro，安装 [Balatro Vortex Extension](https://www.nexusmods.com/site/mods/1315)（1.1.2 已测）并按提示重启。该扩展会自动配置 Lovely（部署到游戏根目录 `winmm.dll`）与 Steamodded（部署到 `%APPDATA%\Balatro\Mods\`）。若已由 Vortex 管理，请统一通过管理器导入 `JokerWeights-1.0.2-Public.zip` 与 `BalatroBot-1.0.0-Public.zip`、启用并部署，避免混用手动副本。
+1. 在 Vortex 的 Games 中添加 Balatro，安装 [Balatro Vortex Extension](https://www.nexusmods.com/site/mods/1315)（1.1.2 已测）并按提示重启。该扩展会自动配置 Lovely（部署到游戏根目录 `winmm.dll`）与 Steamodded（部署到 `%APPDATA%\Balatro\Mods\`）。
+2. 打开 NexusMods 页面（[Joker Weights](https://www.nexusmods.com/balatro/mods/1074) 与 [BalatroBot](https://www.nexusmods.com/balatro/mods/1075)），可直接点击页面右上角 **Vortex（Mod Manager Download）** 一键拉起 Vortex 安装，或下载手动压缩包后通过 Vortex **Install From File** 导入、启用并部署，避免混用手动副本。
 
 ## 手动安装加载器与模组
 

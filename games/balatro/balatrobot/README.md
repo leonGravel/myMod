@@ -46,13 +46,13 @@ Copy-Item -Recurse "$env:APPDATA\Balatro" "$env:APPDATA\Balatro_Backup_$(Get-Dat
 
 1. **Lovely 0.10.0**：从 [Lovely 官方发布页](https://github.com/ethangreen-dev/lovely-injector/releases/tag/v0.10.0) 下载 Windows x64 压缩包，将 `winmm.dll` 放到 `Balatro.exe` 同级目录。
 2. **Steamodded 26.1002.0**：从 [Steamodded 发布页](https://github.com/Steamodded/smods/releases) 下载并解压至 `%APPDATA%\Balatro\Mods\`（若希望开启模组时同步解锁 Steam 成就，可在游戏内 **Mods → Steamodded → Config** 将成就选项设为允许解锁，或在 `%APPDATA%\Balatro\config\Steamodded.jkr` 中确保 `["achievements"]=3`）。
-3. **Joker Weights 1.0.2**（推荐同时安装以启用动态权重策略）：安装方法见同仓库 [Joker Weights 说明](../joker-weights/)。
+3. **Joker Weights 1.0.2**（推荐同时安装以启用动态权重策略）：可直接从 [NexusMods · Joker Weights (#1074)](https://www.nexusmods.com/balatro/mods/1074) 下载安装，说明见同仓库 [Joker Weights 文档](../joker-weights/)。
 
-### 3. 安装 BalatroBot（Vortex 或手动二选一）
+### 3. 安装 BalatroBot（NexusMods / Vortex 或手动二选一）
 
-- **获取安装包**：从仓库 Releases 页或 NexusMods 下载 `BalatroBot-1.0.0-Public.zip`，也可在本目录执行 `pwsh ./scripts/build.ps1` 本地构建生成 `artifacts/BalatroBot-1.0.0-Public.zip`。
-- **方式 A · Vortex 导入**：在 Vortex 中启用 [Balatro Vortex Extension](https://www.nexusmods.com/site/mods/1315)（1.1.2 已测），在 Mods 页点击 **Install From File** 选择 `BalatroBot-1.0.0-Public.zip`，启用并部署。
-- **方式 B · 手动解压**：将 `BalatroBot-1.0.0-Public.zip` 内的 `BalatroBot` 文件夹直接解压到 `%APPDATA%\Balatro\Mods\`，确保路径为 `%APPDATA%\Balatro\Mods\BalatroBot\balatrobot.lua`。
+- **获取安装包**：前往 **[NexusMods · BalatroBot (#1075)](https://www.nexusmods.com/balatro/mods/1075)** 下载（支持网页一键拉起 Vortex），也可在本目录执行 `pwsh ./scripts/build.ps1` 本地构建生成 `artifacts/BalatroBot-1.0.0-Public.zip`。
+- **方式 A · NexusMods + Vortex 一键导入**：在 Vortex 中启用 [Balatro Vortex Extension](https://www.nexusmods.com/site/mods/1315)（1.1.2 已测），在 [NexusMods 页面](https://www.nexusmods.com/balatro/mods/1075) 的 Files 标签页直接点击 **Mod Manager download**，或在 Vortex Mods 页点击 **Install From File** 选择 `BalatroBot-1.0.0-Public.zip`，启用并部署。
+- **方式 B · 手动解压**：在 NexusMods 页面点击 **Manual download** 下载压缩包，将 `BalatroBot-1.0.0-Public.zip` 内的 `BalatroBot` 文件夹直接解压到 `%APPDATA%\Balatro\Mods\`，确保路径为 `%APPDATA%\Balatro\Mods\BalatroBot\balatrobot.lua`。
 
 ---
 

@@ -5,8 +5,8 @@
 | 游戏 | Mod | 功能 | 下载 |
 | --- | --- | --- | --- |
 | [放置之路：古神复苏](games/path-of-idle/) | [Pilgrim Forge](games/path-of-idle/pilgrim-forge/) | 流派配装、推荐天赋、开箱入库 | [v1.2.0 · ZIP](https://github.com/leonGravel/myMod/releases/download/path-of-idle-pilgrim-forge-v1.2.0/PilgrimForge-1.2.0-Public.zip) |
-| [小丑牌](games/balatro/) | [Joker Weights](games/balatro/joker-weights/) | 在收藏里给指定小丑增加商店和小丑包抽取权重 | [v1.0.2 · 安装与构建](games/balatro/joker-weights/#安装) |
-| [小丑牌](games/balatro/) | [BalatroBot](games/balatro/balatrobot/) | 基于 coder/balatrobot 的无屏 JSON-RPC 接口、JokerWeights 联动与全成就/全金贴 Agent | [v1.0.0 · 使用指南](games/balatro/balatrobot/#安装指南) |
+| [小丑牌](games/balatro/) | [Joker Weights](games/balatro/joker-weights/) | 在收藏里给指定小丑增加商店和小丑包抽取权重 | [v1.0.2 · NexusMods](https://www.nexusmods.com/balatro/mods/1074) |
+| [小丑牌](games/balatro/) | [BalatroBot](games/balatro/balatrobot/) | 基于 coder/balatrobot 的无屏 JSON-RPC 接口、JokerWeights 联动与全成就/全金贴 Agent | [v1.0.0 · NexusMods](https://www.nexusmods.com/balatro/mods/1075) |
 
 [所有版本与更新记录](https://github.com/leonGravel/myMod/releases)
 
